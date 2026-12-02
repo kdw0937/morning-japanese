@@ -1,0 +1,15 @@
+{
+  "name": "자세 코치",
+  "short_name": "자세 코치",
+  "description": "카메라로 자세를 평가하고 교정해주는 앱",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1419",
+  "theme_color": "#0f1419",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
